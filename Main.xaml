@@ -86,9 +86,13 @@
       <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main" sap:VirtualizedContainerService.HintSize="926,908" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main" sap:VirtualizedContainerService.HintSize="844,908" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
-      <Variable x:TypeArguments="x:String" Default="[&quot;VND-1010&quot;]" Name="vendor" />
+      <Variable x:TypeArguments="x:String" Name="vendor">
+        <Variable.Default>
+          <VisualBasicValue x:TypeArguments="x:String" ExpressionText="&quot;VND-1010&quot;" />
+        </Variable.Default>
+      </Variable>
       <Variable x:TypeArguments="x:String" Name="invoiceNumber" />
       <Variable x:TypeArguments="x:String" Name="batchID" />
     </Sequence.Variables>
@@ -102,7 +106,7 @@
         <OutArgument x:TypeArguments="x:String">[batchID]</OutArgument>
       </Assign.To>
       <Assign.Value>
-        <InArgument x:TypeArguments="x:String">["B-" &amp; DateTime.Now.ToString("yyyyMMdd-HHmm")]</InArgument>
+        <InArgument x:TypeArguments="x:String">["A-" &amp; DateTime.Now.ToString("yyyyMMdd-HHmm")]</InArgument>
       </Assign.Value>
     </Assign>
     <ui:ForEach x:TypeArguments="x:Int32" CurrentIndex="{x:Null}" DisplayName="For Each - Run" sap:VirtualizedContainerService.HintSize="488,709" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[Enumerable.Range(1,10)]">
