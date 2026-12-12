@@ -123,7 +123,7 @@
                 <PickBranch.Trigger>
                   <ui:WaitUiElementAppear FoundElement="{x:Null}" WaitActive="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element - Sign In Text" sap:VirtualizedContainerService.HintSize="650,107" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_1">
                     <ui:WaitUiElementAppear.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="7ccef43e-9afd-42a8-816a-c16e951bf17b" InformativeScreenshot="647f7d341f3442e6a001d891ea40637e" Selector="&lt;webctrl tag='H1' /&gt;" TimeoutMS="10000">
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="7ccef43e-9afd-42a8-816a-c16e951bf17b" InformativeScreenshot="647f7d341f3442e6a001d891ea40637e" Selector="&lt;webctrl css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;h1' /&gt;" TimeoutMS="10000">
                         <ui:Target.WaitForReady>
                           <InArgument x:TypeArguments="ui:WaitForReady" />
                         </ui:Target.WaitForReady>
@@ -139,7 +139,7 @@
                   </sap:WorkflowViewStateService.ViewState>
                   <ui:TypeInto AlterIfDisabled="{x:Null}" ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Type Into - Username" sap:VirtualizedContainerService.HintSize="616,188.5" sap2010:WorkflowViewState.IdRef="TypeInto_1" SimulateType="True" Text="[username]">
                     <ui:TypeInto.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="949081e1-19db-4f69-8cef-b772aceeaf9f" InformativeScreenshot="cc3d79d810024a4a0bbfb0d2d6ab2668" Selector="&lt;webctrl tag='SPAN' innertext='Username' /&gt;&lt;nav up='1' /&gt;&lt;webctrl tag='INPUT' /&gt;">
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="949081e1-19db-4f69-8cef-b772aceeaf9f" InformativeScreenshot="cc3d79d810024a4a0bbfb0d2d6ab2668" Selector="&lt;webctrl css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;label&amp;gt;input' parentclass='stacked-form' idx='1' /&gt;">
                         <ui:Target.TimeoutMS>
                           <InArgument x:TypeArguments="x:Int32" />
                         </ui:Target.TimeoutMS>
@@ -151,7 +151,7 @@
                   </ui:TypeInto>
                   <ui:TypeSecureText AlterIfDisabled="{x:Null}" ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Type Secure Text - Password" sap:VirtualizedContainerService.HintSize="616,139" sap2010:WorkflowViewState.IdRef="TypeSecureText_1" SecureText="[password]" SimulateType="True">
                     <ui:TypeSecureText.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6741f52b-dd2f-453e-935b-a4a82f30a884" InformativeScreenshot="9083c9c4d1038e0db4c55ea6ed4dc66d" Selector="&lt;webctrl tag='SPAN' innertext='Password' /&gt;&lt;nav up='1' /&gt;&lt;webctrl tag='INPUT' /&gt;">
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6741f52b-dd2f-453e-935b-a4a82f30a884" InformativeScreenshot="9083c9c4d1038e0db4c55ea6ed4dc66d" Selector="&lt;webctrl tag='INPUT' type='password' /&gt;">
                         <ui:Target.TimeoutMS>
                           <InArgument x:TypeArguments="x:Int32" />
                         </ui:Target.TimeoutMS>
@@ -173,7 +173,7 @@
                       </ui:CursorPosition>
                     </ui:Click.CursorPosition>
                     <ui:Click.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a0915db4-ab20-4440-90f6-ff65e17160fb" InformativeScreenshot="d540414a37840d45162ff54298d2755d" Selector="&lt;webctrl tag='BUTTON' /&gt;">
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a0915db4-ab20-4440-90f6-ff65e17160fb" InformativeScreenshot="d540414a37840d45162ff54298d2755d" Selector="&lt;webctrl css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;button' type='submit' class='button-primary' /&gt;">
                         <ui:Target.TimeoutMS>
                           <InArgument x:TypeArguments="x:Int32" />
                         </ui:Target.TimeoutMS>
@@ -189,7 +189,7 @@
                 <PickBranch.Trigger>
                   <ui:WaitUiElementAppear FoundElement="{x:Null}" WaitActive="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element - Welcome Text" sap:VirtualizedContainerService.HintSize="334,87" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_2">
                     <ui:WaitUiElementAppear.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a8c9abff-1b11-44a5-b4bf-32bc175baa70" Selector="&lt;webctrl tag='H1' /&gt;" TimeoutMS="10000">
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a8c9abff-1b11-44a5-b4bf-32bc175baa70" Selector="&lt;webctrl tag='H1' css-selector='body&amp;gt;main&amp;gt;div&amp;gt;h1' /&gt;" TimeoutMS="10000">
                         <ui:Target.WaitForReady>
                           <InArgument x:TypeArguments="ui:WaitForReady" />
                         </ui:Target.WaitForReady>

@@ -100,7 +100,7 @@
       <AssemblyReference>System.Linq.Queryable</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="CheckVendor" sap:VirtualizedContainerService.HintSize="844,2540" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="CheckVendor" sap:VirtualizedContainerService.HintSize="926,2540" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:Boolean" Name="vendorsTextExists" />
       <Variable x:TypeArguments="sd:DataTable" Name="vendorRow" />
@@ -130,7 +130,7 @@
             </sap:WorkflowViewStateService.ViewState>
             <ui:UiElementExists DisplayName="Element Exists - Vendors Text" Exists="[vendorsTextExists]" sap:VirtualizedContainerService.HintSize="616,139" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
               <ui:UiElementExists.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="11c6a335-801e-4af1-a69a-ecfa77622573" InformativeScreenshot="3aaf0c018411623ea49681593ffc66ce" Selector="&lt;webctrl tag='H1' /&gt;" TimeoutMS="10000">
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="11c6a335-801e-4af1-a69a-ecfa77622573" InformativeScreenshot="3aaf0c018411623ea49681593ffc66ce" Selector="&lt;webctrl tag='H1' css-selector='body&amp;gt;main&amp;gt;div&amp;gt;h1' visibleinnertext='Vendor directory' /&gt;" TimeoutMS="10000">
                   <ui:Target.WaitForReady>
                     <InArgument x:TypeArguments="ui:WaitForReady" />
                   </ui:Target.WaitForReady>
@@ -168,7 +168,7 @@
             </If>
             <ui:TypeInto AlterIfDisabled="{x:Null}" ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Type Into - Vendor Code" sap:VirtualizedContainerService.HintSize="616,188.5" sap2010:WorkflowViewState.IdRef="TypeInto_1" SimulateType="True" Text="[in_vendor]">
               <ui:TypeInto.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a137229a-7f0b-4279-a443-0d8a62b75b87" InformativeScreenshot="e7c691156b69ccf14fe6c9c0998137fd" Selector="&lt;webctrl tag='INPUT' /&gt;">
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a137229a-7f0b-4279-a443-0d8a62b75b87" InformativeScreenshot="e7c691156b69ccf14fe6c9c0998137fd" Selector="&lt;webctrl tag='INPUT' css-selector='body&amp;gt;main&amp;gt;div&amp;gt;form&amp;gt;input' type='search' class='field-input' /&gt;">
                   <ui:Target.TimeoutMS>
                     <InArgument x:TypeArguments="x:Int32" />
                   </ui:Target.TimeoutMS>
@@ -190,7 +190,7 @@
                 </ui:CursorPosition>
               </ui:Click.CursorPosition>
               <ui:Click.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="9fd1e967-b69a-472e-95f3-130e42c3d2a5" InformativeScreenshot="7f42e2978a046fe5aa89c452fa27451a" Selector="&lt;webctrl tag='BUTTON' /&gt;">
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="9fd1e967-b69a-472e-95f3-130e42c3d2a5" InformativeScreenshot="7f42e2978a046fe5aa89c452fa27451a" Selector="&lt;webctrl tag='BUTTON' css-selector='body&amp;gt;main&amp;gt;div&amp;gt;form&amp;gt;button' innertext='Search' class='button-primary' /&gt;">
                   <ui:Target.TimeoutMS>
                     <InArgument x:TypeArguments="x:Int32" />
                   </ui:Target.TimeoutMS>
@@ -202,7 +202,7 @@
             </ui:Click>
             <ui:ExtractData DelayBetweenPagesMS="{x:Null}" NextLinkSelector="{x:Null}" SimulateClick="{x:Null}" DataTable="[vendorRow]" DisplayName="Extract Structured Data - Vendor Row" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='TBODY' /&gt;&lt;webctrl tag='TR' /&gt;&lt;/row&gt;&lt;column exact='1' name='VendorCode' attr='text'&gt;&lt;webctrl tag='TBODY' /&gt;&lt;webctrl tag='TR' /&gt;&lt;webctrl tag='TD' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Status' attr='text'&gt;&lt;webctrl tag='TBODY' /&gt;&lt;webctrl tag='TR' /&gt;&lt;webctrl tag='TD' idx='4' /&gt;&lt;/column&gt;&lt;/extract&gt;" sap:VirtualizedContainerService.HintSize="616,130" sap2010:WorkflowViewState.IdRef="ExtractData_1" MaxNumberOfResults="100">
               <ui:ExtractData.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="aed310ef-ff12-4a54-b547-16c5a4832059" InformativeScreenshot="a6f741030248f9401c2f134fb9e411c7" Selector="&lt;webctrl tag='TABLE' class='data-table' /&gt;">
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="aed310ef-ff12-4a54-b547-16c5a4832059" InformativeScreenshot="a6f741030248f9401c2f134fb9e411c7" Selector="&lt;webctrl tag='TABLE' class='data-table' css-selector='body&amp;gt;main&amp;gt;div&amp;gt;table' /&gt;">
                   <ui:Target.TimeoutMS>
                     <InArgument x:TypeArguments="x:Int32" />
                   </ui:Target.TimeoutMS>
@@ -216,7 +216,7 @@
         </ActivityAction>
       </ui:BrowserScope.Body>
     </ui:BrowserScope>
-    <If Condition="[vendorRow.AsEnumerable().Any(&#xD;&#xA;    Function(row) _&#xD;&#xA;        row(&quot;VendorCode&quot;).ToString.Trim.Equals(&#xD;&#xA;            in_vendor.Trim,&#xD;&#xA;            StringComparison.OrdinalIgnoreCase&#xD;&#xA;        ) AndAlso&#xD;&#xA;        row(&quot;Status&quot;).ToString.Trim.Equals(&#xD;&#xA;            &quot;Active&quot;,&#xD;&#xA;            StringComparison.OrdinalIgnoreCase&#xD;&#xA;        )&#xD;&#xA;)]" DisplayName="If - Valid Vendor" sap:VirtualizedContainerService.HintSize="684,626" sap2010:WorkflowViewState.IdRef="If_2">
+    <If Condition="[vendorRow.AsEnumerable().Any(&#xA;    Function(row) _&#xA;        row(&quot;VendorCode&quot;).ToString.Trim.Equals(&#xA;            in_vendor.Trim,&#xA;            StringComparison.OrdinalIgnoreCase&#xA;        ) AndAlso&#xA;        row(&quot;Status&quot;).ToString.Trim.Equals(&#xA;            &quot;Active&quot;,&#xA;            StringComparison.OrdinalIgnoreCase&#xA;        )&#xA;)]" DisplayName="If - Valid Vendor" sap:VirtualizedContainerService.HintSize="684,626" sap2010:WorkflowViewState.IdRef="If_2">
       <If.Then>
         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,227" sap2010:WorkflowViewState.IdRef="Sequence_5">
           <sap:WorkflowViewStateService.ViewState>
